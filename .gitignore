@@ -1,0 +1,10 @@
+# Python virtual environment (each computer makes its own: pip install -r requirements.txt)
+.venv/
+__pycache__/
+*.pyc
+
+# Mac files
+.DS_Store
+
+# Local AI tool config (paths only work on this Mac)
+.mcp.json
