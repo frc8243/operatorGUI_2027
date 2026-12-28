@@ -52,6 +52,7 @@ echo Building Sidecar.exe ^(takes a minute^)...
   --onedir %MODE% --name Sidecar ^
   --collect-all cmu_graphics --collect-all ntcore ^
   --collect-all wpiutil --collect-all wpinet ^
+  --add-data ".venv\Lib\site-packages\native;native" ^
   sidecar.py
 if errorlevel 1 (
   echo.
